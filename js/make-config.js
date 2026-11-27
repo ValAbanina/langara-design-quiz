@@ -3,7 +3,7 @@
  * Example:
  * const WEBHOOK_URL = "https://hook.us1.make.com/xxxxxxxxxxxxxxxxxxxx";
  */
-const WEBHOOK_URL = "PASTE_YOUR_MAKE_WEBHOOK_URL_HERE";
+const WEBHOOK_URL = "https://hook.us2.make.com/k2o7eev2m1zlrfmiv4w1udzgj4do7z52";
 
 // Expose for main.js
 window.WEBHOOK_URL = WEBHOOK_URL;
